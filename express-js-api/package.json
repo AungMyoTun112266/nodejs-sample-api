@@ -10,7 +10,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "mkdir express-js-api && cd express-js-api npm init -y npm i express cors morgan dotenv npm i -D nodemon",
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^17.2.1",
